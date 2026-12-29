@@ -2,7 +2,7 @@
 
 **An AI-powered legal information assistant designed to help students and young adults in India understand their rights through accessible, retrieval-grounded explanations.**
 
-<<<<<<< HEAD
+
 Youth Rights AI aims to make legal information easier to understand by combining document retrieval, semantic search, and large language models. The long-term goal is to help users explore relevant legal provisions, understand their meaning in simple language, and identify reliable sources for further reading.
 
 > **Project status:** Active development — backend foundation implemented; RAG integration, frontend, testing, and deployment are ongoing goals.
